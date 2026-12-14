@@ -15,7 +15,7 @@ services:
 
   fastapi:
     build: ./fastapi
-    container_name: na_fastapi
+
     restart: always
     ports:
       - "8009:8000"
