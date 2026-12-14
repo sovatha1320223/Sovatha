@@ -1,21 +1,13 @@
-
 from fastapi import FastAPI
 
-app = FastAPI(
-    title="NA System API",
-    description="My first FastAPI project",
-    version="1.0.0"
-)
+app = FastAPI()
+
 
 @app.get("/")
-def home():
-    return {
-        "message": "Welcome to NA System",
-        "status": "Running"
-    }
+def read_root():
+    return {"Hello": "My name is Vatha!"}
 
-@app.get("/health")
-def health():
-    return {
-        "status": "healthy"
-    }
+
+@app.get("/user")
+def read_user(name: str, age: int):
+    return {"name": name, "age": age}
