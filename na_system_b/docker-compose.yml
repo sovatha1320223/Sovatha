@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
 
     ports:
-      - "8008:8000"
+      - "8082:8000"
 
   client:
     build:
@@ -13,11 +13,11 @@ services:
       dockerfile: Dockerfile
 
     ports:
-      - "8009:8000"
+      - "8073:8000"
 
   fastapi:
     build:
       context: .
       dockerfile: fastapi/Dockerfile
     ports:
-      - "8123:8000"
+      - "8853:8000"
