@@ -6,4 +6,4 @@ services:
       context: .
       dockerfile: fastapi/Dockerfile
     ports:
-      - "0757:8000"
+      - "5707:8000"
