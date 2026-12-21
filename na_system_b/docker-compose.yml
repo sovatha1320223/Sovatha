@@ -1,9 +1,23 @@
 services:
-  
-
   fastapi:
     build:
       context: .
+      
       dockerfile: fastapi/Dockerfile
     ports:
       - "5707:8000"
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:17
+      POSTGRES_DB: database
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: adminadmin
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
