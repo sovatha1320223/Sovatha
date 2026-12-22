@@ -4,7 +4,7 @@ import os
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql://admin:adminadmin@localhost:5432/database"
+    "postgresql://admin:adminadmin@127.0.0.1:5438/database"
 )
 
 
